@@ -1,6 +1,6 @@
 # I let AI play Monopoly against my friends
 
-**[ai-plays-monopoly.mp4](ai-plays-monopoly.mp4)**: an 82-second vertical short cut from a 96-minute Roblox Monopoly game.
+**▶ [Watch it here](https://deckno.github.io/astranoomies-clip/)** (GitHub can't play the mp4 inline). File: [ai-plays-monopoly.mp4](ai-plays-monopoly.mp4), an 82-second vertical short cut from a 96-minute Roblox Monopoly game.
 
 The AI (Deckno, green) takes 1st place and turns down every offer, until Carlos sells it a monopoly for $1,100 and hands over the wrong property.
 
